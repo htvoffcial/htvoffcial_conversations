@@ -1,3 +1,0 @@
-saved_at_utc=2026-12-09T14:41:50Z
-target=https://conversations.harutv.me/
-run_id=48326657715
